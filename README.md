@@ -1,4 +1,4 @@
-## 你好，我是杜睿（Raymund）👋
+## 你好，我是Ray
 
 把模糊的问题，做成可验证的 AI 产品 —— 相信用会提方案，也信人做决定。
 
@@ -10,6 +10,4 @@
 
 写过的东西：[OMNA 竞品分析](https://github.com/du24601-png/OMNA/blob/HEAD/docs/competitive-analysis.md) · [OMNA 美国 GTM 方案](https://github.com/du24601-png/OMNA/blob/HEAD/docs/gtm/OMNA_US_GTM_Strategy_v1.pdf) · [Research Canvas 的三个核心差异](https://github.com/du24601-png/research-canvas#三个核心差异)
 
-中南大学会计学本科（AI 智能财务方向）· 券商研究 & 审计实习 · 正在找 **AI 产品经理** 机会（Shanghai / Remote）
 
-[简历 PDF](https://github.com/du24601-png/du24601-png/blob/main/DuRui_Resume.pdf) · [作品集](https://raymund-portfolio-rouge.vercel.app/) · du24601@gmail.com
